@@ -5,7 +5,7 @@ Delivery Dates Research compares the delivery dates data-center operators promis
 
 ## Current figures
 
-29 of 79 past-due delivery promises slipped (36.7%): 21 delivered late, 8 moved later. Among those delivered late, the median was 62 days late, range 1 to 366.
+As of Oct. 7, 2026, 31 of 79 past-due delivery promises slipped (39.2%): 22 delivered late and 9 moved to a later date. 40 of 79 (50.6%) were delivered on time. Among those delivered late, the median was 62 days late, range 1 to 366.
 
 ## Links
 
