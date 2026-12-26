@@ -1,0 +1,69 @@
+/* DDR homepage redesign r2 (staged; r2: phone toolbar no longer runs under the zoom buttons, shorter desktop map so the stat line shows): tour + big clickable map lead. Local fonts only. */
+@font-face{font-family:'DDR Display';src:url('fonts/f0.ttf') format('truetype');font-weight:800;font-display:swap}
+@font-face{font-family:'DDR Sans';src:url('fonts/f5.ttf') format('truetype');font-weight:400;font-display:swap}
+@font-face{font-family:'DDR Sans';src:url('fonts/f6.ttf') format('truetype');font-weight:600;font-display:swap}
+@font-face{font-family:'DDR Mono';src:url('fonts/f2.ttf') format('truetype');font-weight:400;font-display:swap}
+
+.hm{background:#050d1a;color:#e8eef7;font-family:'DDR Sans',system-ui,sans-serif;padding:34px 0 30px}
+.hm *{box-sizing:border-box}
+.hm-wrap{max-width:1320px;margin:0 auto;padding:0 28px}
+.hm-kick{font-family:'DDR Mono',monospace;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#f2a900;margin:0 0 10px}
+.hm h1.hm-title{font-family:'DDR Display','Arial Narrow',sans-serif;font-weight:800;text-transform:uppercase;font-size:clamp(44px,6.4vw,92px);line-height:.95;margin:0 0 12px;color:#f4f7fb;letter-spacing:.005em}
+.hm-sub{font-size:clamp(16px,1.4vw,20px);line-height:1.45;color:#c6d3e5;max-width:760px;margin:0 0 18px}
+.hm-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:0 0 18px}
+.hm-btn{display:inline-flex;align-items:center;gap:10px;font:600 16px/1 'DDR Sans',sans-serif;border-radius:999px;padding:14px 22px;cursor:pointer;border:1px solid #2a4f7e;background:transparent;color:#e8eef7;text-decoration:none}
+.hm-btn.gold{background:#f2a900;border-color:#f2a900;color:#0b1f3a;font-size:17px;padding:15px 26px}
+.hm-btn:focus-visible{outline:3px solid #8db6ea;outline-offset:3px}
+.hm-play{width:0;height:0;border-left:11px solid #0b1f3a;border-top:7px solid transparent;border-bottom:7px solid transparent}
+.hm-pilot{font-size:13px;color:#9db0c8}
+
+.hm-mapbox{position:relative;border:1px solid #1d3f68;border-radius:18px;overflow:hidden;background:#071629;box-shadow:0 30px 80px rgba(0,0,0,.45)}
+.hm-canvas{display:block;width:100%;height:min(64vh,640px);cursor:grab;touch-action:none}
+.hm-tools{position:absolute;left:14px;top:14px;display:flex;flex-wrap:wrap;gap:8px;z-index:3}
+.hm-chip{font:600 13px 'DDR Sans',sans-serif;border-radius:999px;padding:8px 14px;border:1px solid #2a4f7e;background:rgba(7,22,41,.88);color:#d6e0ee;cursor:pointer}
+.hm-chip[aria-pressed="true"]{background:#f2a900;border-color:#f2a900;color:#0b1f3a}
+.hm-zoom{position:absolute;right:14px;top:14px;display:flex;flex-direction:column;gap:6px;z-index:3}
+.hm-zoom button{width:38px;height:38px;border-radius:10px;border:1px solid #2a4f7e;background:rgba(7,22,41,.88);color:#fff;font-size:20px;cursor:pointer}
+.hm-legend{position:absolute;left:14px;bottom:14px;display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12px;color:#c6d3e5;background:rgba(5,13,26,.78);padding:6px 10px;border-radius:8px;z-index:2}
+.hm-legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:-1px}
+.hm-tip{position:absolute;pointer-events:none;background:#0b1a30;border:1px solid #2a4f7e;color:#fff;font-size:13px;padding:5px 9px;border-radius:7px;z-index:4;display:none;max-width:260px}
+.hm-loading{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#9db0c8;font-size:14px}
+
+.hm-panel{position:absolute;right:14px;top:64px;bottom:14px;width:min(380px,calc(100% - 28px));overflow:auto;background:rgba(9,22,41,.97);border:1px solid #1d3f68;border-left:4px solid #f2a900;border-radius:14px;padding:18px 18px 16px;z-index:5;display:none}
+.hm-panel[open]{display:block}
+.hm-panel-x{position:absolute;right:10px;top:10px;background:transparent;border:1px solid #2a4f7e;color:#e8eef7;border-radius:8px;padding:4px 9px;cursor:pointer}
+.hm-panel h2{font-family:'DDR Sans',sans-serif;font-weight:600;font-size:20px;color:#f4f7fb;margin:0 34px 4px 0;line-height:1.2}
+.hm-panel .hm-meta{font-size:13px;color:#9db0c8;margin:0 0 10px}
+.hm-stage{display:inline-block;font-size:12px;border:1px solid #2a4f7e;border-radius:999px;padding:3px 10px;color:#d6e0ee;margin:0 0 10px}
+.hm-field{border-top:1px solid #1d3f68;padding:9px 0}
+.hm-field b{display:block;font-family:'DDR Mono',monospace;font-weight:400;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#f2a900;margin-bottom:3px}
+.hm-field span{font-size:14px;color:#e8eef7}
+.hm-field span.empty{color:#8fa3bf;font-style:italic}
+.hm-field small{display:block;font-size:12px;color:#9db0c8;margin-top:3px}
+.hm-field a,.hm-panel a{color:#8db6ea}
+.hm-panel .hm-src{font-size:12.5px;color:#9db0c8;margin:8px 0 0}
+.hm-panel .hm-nia{font-size:12px;color:#9db0c8;margin:10px 0 0}
+
+.hm-under{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;margin-top:12px}
+.hm-stat{font-size:14px;color:#d6e0ee;margin:0}
+.hm-credit{font-size:12px;color:#8fa3bf;margin:6px 0 0;line-height:1.5}
+.hm-credit a{color:#9db0c8}
+
+/* Demote the old hero, scoreboard and newsletter: smaller, still readable */
+main.fx-root .fx-hero{padding:28px 0 36px}
+main.fx-root .fx-hero h1{font-size:clamp(26px,3vw,38px)}
+main.fx-root .fx-stage{transform:scale(.82);transform-origin:top center}
+main.fx-root .fx-stats b{font-size:26px}
+#latest h2{font-size:clamp(22px,2.2vw,30px)}
+#newsletter h2{font-size:clamp(22px,2.2vw,30px)}
+
+@media (max-width:760px){
+  .hm-tools{right:60px}
+  .hm-chip{padding:8px 11px}
+  .hm{padding:22px 0 22px}
+  .hm-wrap{padding:0 14px}
+  .hm-canvas{height:62vh}
+  .hm-panel{top:auto;left:8px;right:8px;bottom:8px;width:auto;max-height:62%}
+  .hm-legend{display:none}
+  main.fx-root .fx-stage{transform:none}
+}

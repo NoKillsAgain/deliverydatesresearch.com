@@ -1,0 +1,103 @@
+{
+  "id": "ellendale-nd",
+  "rev": "r2",
+  "siteName": "Polaris Forge 1, Ellendale, North Dakota",
+  "shortName": "Ellendale, North Dakota",
+  "company": "Applied Digital",
+  "companyTicker": "APLD",
+  "location": "Ellendale, North Dakota",
+  "lat": 46.0,
+  "lon": -98.53,
+  "mapSiteId": "s20de662f",
+  "stage": "Power turned on",
+  "outcome": "on time",
+  "outcomeLabel": "Delivered on time",
+  "disclaimer": "Not investment advice.",
+  "panels": {
+    "plannedBuild": { "text": null, "cite": null },
+    "futureBuild": { "text": null, "cite": null },
+    "currentTenants": { "text": null, "cite": null },
+    "potentialTenants": { "text": null, "cite": null }
+  },
+  "exitCard": null,
+  "steps": [
+    {
+      "kind": "intro",
+      "kicker": "Live tour · pilot",
+      "title": "Take the live tour",
+      "body": "Zoom from the world map into one data center site. Read the delivery date the company filed, then what a later filing said happened. You move through it yourself with Next and Back.",
+      "camera": { "view": "world" }
+    },
+    {
+      "kind": "map",
+      "kicker": "Step 1 · The map",
+      "title": "Data centers mapped around the world",
+      "body": "Each small blue dot is a data center mapped in OpenStreetMap. The larger dots are data center sites Delivery Dates Research tracks.",
+      "camera": { "view": "world" }
+    },
+    {
+      "kind": "map",
+      "kicker": "Step 2 · Zooming in",
+      "title": "North Dakota",
+      "body": "The tour moves in toward one site in the northern plains.",
+      "camera": { "lon": -98.53, "lat": 46.0, "spanDeg": 22 }
+    },
+    {
+      "kind": "site",
+      "kicker": "Step 3 · The site",
+      "title": "Polaris Forge 1, Ellendale, North Dakota",
+      "body": "Applied Digital's campus in Ellendale, North Dakota. The promise below is for the building leased to CoreWeave that the June 2025 filing calls Building 2.",
+      "camera": { "lon": -98.53, "lat": 46.0, "spanDeg": 1.6 }
+    },
+    {
+      "kind": "promise",
+      "kicker": "Step 4 · The promise, as filed",
+      "title": "Services to start in the second half of 2025",
+      "quote": "With respect to the Building 2 Datacenter Lease, the Company is obligated to commence providing services at specified dates during the second half of calendar 2025;",
+      "source": "Applied Digital Form 8-K, filed June 2, 2025",
+      "accession": "0001641172-25-013199",
+      "url": "https://www.sec.gov/Archives/edgar/data/1144879/000164117225013199/form8-k.htm",
+      "facts": [
+        ["Promised window ends", "Dec. 31, 2025"],
+        ["Tenant at signing", "CoreWeave, Inc."]
+      ],
+      "support": {
+        "quote": "Building 2 Datacenter Lease, dated May 28, 2025, by and between APLD ELN-02 LLC and CoreWeave, Inc.",
+        "source": "Same 8-K, Exhibit index, Ex. 10.1"
+      },
+      "camera": { "lon": -98.53, "lat": 46.0, "spanDeg": 1.6 }
+    },
+    {
+      "kind": "outcome",
+      "kicker": "Step 5 · How it turned out",
+      "title": "On time",
+      "quote": "The first lease is for the full capacity of our 100 MW data center that was completed and became operational in October 2025",
+      "source": "Applied Digital Form 10-Q, filed Jan. 8, 2026",
+      "accession": "0001144879-26-000006",
+      "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000006/apld-20251130.htm",
+      "body": "October 2025 falls inside the second half of 2025, so this promise was delivered on time.",
+      "note": "Applied Digital's newer filings number this 100 MW building as PF1 Building 1. The 150 MW building they now call Building 2 is a separate promise.",
+      "noteSource": "Applied Digital investor deck, 8-K Ex. 99.1, filed Nov. 27, 2026, accession 0001144879-26-000069",
+      "camera": { "lon": -98.53, "lat": 46.0, "spanDeg": 1.6 }
+    },
+    {
+      "kind": "exit",
+      "kicker": "The promise and the later filing, side by side",
+      "title": "Applied Digital Ellendale: Building 2 lease delivered on time",
+      "left": {
+        "label": "The promise, as filed",
+        "source": "8-K, filed June 2, 2025 · acc 0001641172-25-013199",
+        "quote": "With respect to the Building 2 Datacenter Lease, the Company is obligated to commence providing services at specified dates during the second half of calendar 2025;",
+        "foot": "Promised window ends Dec. 31, 2025"
+      },
+      "right": {
+        "label": "The later filing",
+        "source": "10-Q, filed Jan. 8, 2026 · acc 0001144879-26-000006",
+        "quote": "The first lease is for the full capacity of our 100 MW data center that was completed and became operational in October 2025",
+        "foot": "Delivered on time."
+      },
+      "sources": "Sources: Applied Digital Forms 8-K (June 2, 2025) and 10-Q (Jan. 8, 2026), SEC EDGAR.",
+      "camera": { "view": "world" }
+    }
+  ]
+}
