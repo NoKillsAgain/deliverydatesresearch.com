@@ -171,6 +171,8 @@ section{padding:80px 0;border-top:1px solid var(--line)}
 })();
 </script>
 
+<link rel="stylesheet" href="tour/tour-r2.css">
+<link rel="stylesheet" href="tour/homemap-r2.css">
 </head><body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
 <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
@@ -188,11 +190,28 @@ section{padding:80px 0;border-top:1px solid var(--line)}
 <header class="site"><div class="wrap bar"><a class="brand" href="#top"><img src="assets/ddr_logo_800.png" alt="" width="40" height="40"><span>Delivery Dates Research</span></a>
 <nav><a href="#index">Index</a><a href="coverage.html">Scoreboard</a><a href="#research">Research</a><a href="#newsletter">Newsletter</a><a class="nav-cta" href="https://ddresearch.gumroad.com/l/delivery-dates">Get the report</a></nav></div></header>
 
+<section class="hm" id="home-map" aria-labelledby="hm-title"><div class="hm-wrap">
+<p class="hm-kick">Data-center delivery dates · checked against SEC filings</p>
+<h1 class="hm-title" id="hm-title">Data centers mapped around the world</h1>
+<p class="hm-sub">Click a gold dot to see the company's promised date and where the site stands, with the source.</p>
+<div class="hm-actions"><button type="button" class="hm-btn gold" data-tour-open="tour/sites/ellendale-nd-r2.json"><span class="hm-play" aria-hidden="true"></span>Take the live tour</button><a class="hm-btn" href="#home-map" data-explore-map>Explore the map</a><a class="hm-btn" href="https://deliverydates.substack.com/subscribe">Subscribe free</a><span class="hm-pilot">Tour pilot: Applied Digital, Ellendale, North Dakota.</span></div>
+<div class="hm-mapbox">
+<canvas class="hm-canvas" tabindex="0" aria-label="Map of data centers. Drag to move, scroll or use plus and minus to zoom, click a dot to open its panel."></canvas>
+<div class="hm-loading">Loading the map…</div>
+<div class="hm-tools"><button type="button" class="hm-chip" data-us>United States</button><button type="button" class="hm-chip" data-world>World</button><button type="button" class="hm-chip" data-energy aria-pressed="false">Energy layer: off</button></div>
+<div class="hm-zoom"><button type="button" data-zin aria-label="Zoom in">+</button><button type="button" data-zout aria-label="Zoom out">−</button></div>
+<div class="hm-legend"><span><i style="background:#f2a900"></i>Tracked site</span><span><i style="background:#8db6ea"></i>Data center mapped in OpenStreetMap</span><span data-energy-legend hidden><i style="background:#ff8a5b;border-radius:0"></i>Power plant (EIA)</span></div>
+<div class="hm-tip" aria-hidden="true"></div>
+<aside class="hm-panel" role="dialog" aria-label="Site details"></aside>
+</div>
+<div class="hm-under"><p class="hm-stat">31 of 79 promises slipped (22 late + 9 moved), 39.2%, median 62 days, range 1–366, as of Oct. 7, 2026.</p></div>
+<p class="hm-credit">Dot locations from © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a> (ODbL) and Epoch AI (CC BY 4.0). Power and cost figures from Epoch AI are estimates, not filings. Not investment advice. The map keeps growing.<br>Energy layer: power plants from the U.S. Energy Information Administration (EIA-860, EIA-860M and EIA-923; public domain). Borders: Natural Earth and U.S. Census Bureau (public domain).</p>
+</div></section>
 <main class="fx-root" id="top"><div class="fx-wrap">
 <div class="fx-hero">
  <div>
   <div class="fx-kick">Data-center delivery dates · checked against SEC filings</div>
-  <h1>Companies promise dates. <em>We read what they filed next.</em></h1>
+  <h2 class="fx-was-h1">Companies promise dates. <em>We read what they filed next.</em></h2>
   <section class="index-hook" id="index">
     <div class="metric-card">
       <p class="metric-claim">Bitcoin miners and AI data centers filed 79 delivery dates with the SEC, all due between December 2021 and September 2026. 40 were delivered on time.</p>
@@ -413,4 +432,6 @@ const d=document.getElementById('dots');for(let k=0;k<79;k++){const i=document.c
 <div><p class="f-col-title">Contact</p><a href="#contact">Contact form</a><a href="advertise.html">Advertise</a><a href="https://www.passionfroot.me/delivery-dates-research">Sponsor via Passionfroot</a><a href="request.html">Request a ticker</a><span class="f-note">Questions or corrections: reply to your Gumroad receipt or to any newsletter email.</span></div>
 <div><p class="f-col-title">Follow</p><a href="https://x.com/DDResearchDesk">X</a><a href="https://x.com/KyleFosterDDR">Founder</a><a href="https://www.instagram.com/ddresearchdesk/">Instagram</a><a href="https://www.linkedin.com/company/delivery-dates-research">LinkedIn</a><a href="https://substack.com/@ddresearchdesk">Notes</a><a href="https://www.reddit.com/user/DDResearchDesk">Reddit</a><a href="https://github.com/NoKillsAgain/deliverydatesresearch.com">GitHub</a></div></div>
 <div class="f-bot"><p>© 2026 Delivery Dates Research · <a href="terms.html">Terms</a> · <a href="license.html">Dataset license</a> · <a href="privacy.html">Privacy</a> · <a href="corrections.html">Corrections</a> · <a href="about.html">About</a> · <a href="press.html">Press</a> · <a href="find-us.html">Find us</a> · <a class="f-support" href="https://x.com/KyleFosterDDR" target="_blank" rel="noopener">Support</a></p></div><div class="f-disc-wrap"><p class="f-disc">Informational research only, not investment advice. Not personalized recommendations. Delivery Dates Research is not affiliated with and receives no compensation from any covered company. Errors are possible. Confirmed corrections are published with a date.</p><p class="f-disc">As of the release date, Delivery Dates Research holds no position in any covered company's securities.</p></div></div></footer>
+<script src="tour/tour-r1.js" defer></script>
+<script src="tour/homemap-r4.js" defer></script>
 </body></html>

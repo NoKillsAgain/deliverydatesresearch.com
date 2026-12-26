@@ -1,0 +1,2266 @@
+{
+ "fields": {
+  "plannedBuild": "Planned build",
+  "futureBuild": "Future build",
+  "currentTenants": "Current tenants",
+  "potentialTenants": "Potential tenants"
+ },
+ "emptyText": "Not in a filing yet",
+ "dots": {
+  "s2c104ec4": {
+   "plannedBuild": {
+    "text": "\"Commenced construction at Moses Lake; expected to be first energized site generating HPC revenue in 2027\"",
+    "quote": "Commenced construction at Moses Lake; expected to be first energized site generating HPC revenue in 2027",
+    "cite": {
+     "label": "Keel Infrastructure Corp., Exhibit 99.1 (Q3 2026 results press release), filed Nov. 5, 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1812477/000181247726000041/keelinfrastructureq326resu.htm",
+     "accession": "0001812477-26-000041"
+    }
+   },
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s575162e2": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sc6a0dda9": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s4f3928ce": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s90f96ea7": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s1d380025": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s804b3b57": {
+   "plannedBuild": {
+    "text": "\"We expect to commission the remaining 11 MW during the second half of 2024, providing strategic flexibility around the next BTC halving.\"",
+    "quote": "We expect to commission the remaining 11 MW during the second half of 2024, providing strategic flexibility around the next BTC halving.",
+    "cite": {
+     "label": "Bitfarms Ltd. (now Keel Infrastructure), Form 6-K, Exhibit 99.1, filed Apr. 11, 2023",
+     "url": "https://www.sec.gov/Archives/edgar/data/1812477/000121390023028839/ea176792ex99-1_bitfarms.htm",
+     "accession": "0001213900-23-028839"
+    }
+   },
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s57442668": {
+   "plannedBuild": {
+    "text": "\"Our miner upgrades are progressing at a rapid pace, with Bunker and Cowansville scheduled to be completed in May and Leger following in June.\"",
+    "quote": "Our miner upgrades are progressing at a rapid pace, with Bunker and Cowansville scheduled to be completed in May and Leger following in June.",
+    "cite": {
+     "label": "Bitfarms Ltd. (now Keel Infrastructure), Form 6-K, Exhibit 99.1, filed May 15, 2024",
+     "url": "https://www.sec.gov/Archives/edgar/data/1812477/000121390024038494/ea020510401ex99-1_bitfarms.htm",
+     "accession": "0001213900-24-038494"
+    }
+   },
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s20de662f": {
+   "plannedBuild": {
+    "text": "\"Our third HPC building at our Polaris Forge 1 campus, which is expected to provide an additional 150MW of capacity, is currently under construction. We anticipate reaching full ready for service in calendar year 2027.\"",
+    "quote": "Our third HPC building at our Polaris Forge 1 campus, which is expected to provide an additional 150MW of capacity, is currently under construction. We anticipate reaching full ready for service in calendar year 2027.",
+    "cite": {
+     "label": "Applied Digital Form 10-Q for the quarter ended Aug. 31, 2026, filed Oct. 7, 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/apld-20260831.htm",
+     "accession": "0001144879-26-000059"
+    }
+   },
+   "futureBuild": null,
+   "currentTenants": {
+    "text": "CoreWeave, Inc. (tenant at signing, May 2025): \"Building 2 Datacenter Lease, dated May 28, 2025, by and between APLD ELN-02 LLC and CoreWeave, Inc.\"",
+    "cite": {
+     "label": "Applied Digital Form 8-K, filed June 2, 2025, Exhibit index, Ex. 10.1",
+     "url": "https://www.sec.gov/Archives/edgar/data/1144879/000164117225013199/form8-k.htm",
+     "accession": "0001641172-25-013199"
+    }
+   },
+   "potentialTenants": null
+  },
+  "s645fc20e": {
+   "plannedBuild": {
+    "text": "\"Our two buildings at our Polaris Forge 2 campus, with an aggregate 300MW of capacity, are currently under construction. We anticipate reaching initial ready for service in the second half of calendar year 2026 and full capacity in early calendar year 2027.\"",
+    "quote": "Our two buildings at our Polaris Forge 2 campus, with an aggregate 300MW of capacity, are currently under construction. We anticipate reaching initial ready for service in the second half of calendar year 2026 and full capacity in early calendar year 2027.",
+    "cite": {
+     "label": "Applied Digital Form 10-Q for the quarter ended Aug. 31, 2026, filed Oct. 7, 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/apld-20260831.htm",
+     "accession": "0001144879-26-000059"
+    }
+   },
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s550ac43a": {
+   "plannedBuild": {
+    "text": "\"Our two buildings at our Polaris Forge 3 campus, with an aggregate 300MW capacity, are currently under construction. We anticipate reaching initial ready for service in the second half of calendar year 2027 and full capacity in the second half of calendar year 2028.\"",
+    "quote": "Our two buildings at our Polaris Forge 3 campus, with an aggregate 300MW capacity, are currently under construction. We anticipate reaching initial ready for service in the second half of calendar year 2027 and full capacity in the second half of calendar year 2028.",
+    "cite": {
+     "label": "Applied Digital Form 10-Q for the quarter ended Aug. 31, 2026, filed Oct. 7, 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/apld-20260831.htm",
+     "accession": "0001144879-26-000059"
+    }
+   },
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s2c304078": {
+   "plannedBuild": {
+    "text": "\"Our two buildings at our Delta Forge 1 campus, with an aggregate 300MW capacity, are currently under construction. We anticipate reaching initial ready for service in the first half of calendar year 2027 and full capacity in early calendar 2028.\"",
+    "quote": "Our two buildings at our Delta Forge 1 campus, with an aggregate 300MW capacity, are currently under construction. We anticipate reaching initial ready for service in the first half of calendar year 2027 and full capacity in early calendar 2028.",
+    "cite": {
+     "label": "Applied Digital Form 10-Q for the quarter ended Aug. 31, 2026, filed Oct. 7, 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/apld-20260831.htm",
+     "accession": "0001144879-26-000059"
+    }
+   },
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s71cb1922": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s3b8ee911": {
+   "plannedBuild": {
+    "text": "\"101 MW site acquired, fully licensed and permitted for the construction of an on-site natural gas power plant. Energization is now expected in Q4 2027.\"",
+    "quote": "101 MW site acquired, fully licensed and permitted for the construction of an on-site natural gas power plant. Energization is now expected in Q4 2027.",
+    "cite": {
+     "label": "Bitdeer Technologies Group, Exhibit 99.1 (Q3 2026 results), filed Nov. 10, 2026. Table row label: \"4) Fox Creek, Alberta, Canada 101 Q4’27\"",
+     "url": "https://www.sec.gov/Archives/edgar/data/1899123/000121390026117797/ea031140301ex99-1.htm",
+     "accession": "0001213900-26-117797"
+    }
+   },
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sac818461": {
+   "plannedBuild": {
+    "text": "\"Tydal, Norway – phase 1 60.5 Q4’26 Colocation\"",
+    "quote": "Tydal, Norway – phase 1 60.5 Q4’26 Colocation",
+    "cite": {
+     "label": "Bitdeer Technologies Group, Exhibit 99.1 (Q3 2026 results), filed Nov. 10, 2026. Table row label: \"6) Tydal, Norway – phase 1 60.5 Q4’26\"",
+     "url": "https://www.sec.gov/Archives/edgar/data/1899123/000121390026117797/ea031140301ex99-1.htm",
+     "accession": "0001213900-26-117797"
+    }
+   },
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sc293c03e": {
+   "plannedBuild": {
+    "text": "\"Construction of the 179 MW load increase is underway, with phased energization beginning in Q4 2026.\"",
+    "quote": "Construction of the 179 MW load increase is underway, with phased energization beginning in Q4 2026.",
+    "cite": {
+     "label": "Bitdeer Technologies Group, Exhibit 99.1 (Q3 2026 results), filed Nov. 10, 2026. Table row label: \"3) Rockdale, TX 179 Q4’26 (phased)\"",
+     "url": "https://www.sec.gov/Archives/edgar/data/1899123/000121390026117797/ea031140301ex99-1.htm",
+     "accession": "0001213900-26-117797"
+    }
+   },
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s58b0d335": {
+   "plannedBuild": {
+    "text": "\"We are progressing with the construction of Phase 1 of a 266MW mining datacenter in Clarington, Ohio, expected to finish by the third quarter of 2025, while Phase 2 of the same facility, with a capacity of 304MW, is currently pending approval and in negotiation with the landlord.\"",
+    "quote": "We are progressing with the construction of Phase 1 of a 266MW mining datacenter in Clarington, Ohio, expected to finish by the third quarter of 2025, while Phase 2 of the same facility, with a capacity of 304MW, is currently pending approval and in negotiation with the landlord.",
+    "cite": {
+     "label": "Bitdeer Technologies Group Form 20-F, filed Apr. 2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1899123/000114036125014766/ef20038928_20f.htm",
+     "accession": "0001140361-25-014766"
+    }
+   },
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s1f30aa06": {
+   "plannedBuild": {
+    "text": "\"Massillon, Ohio 221 In progress Mid-to-late 2025\"",
+    "quote": "Massillon, Ohio 221 In progress Mid-to-late 2025",
+    "cite": {
+     "label": "Bitdeer Technologies Group, Exhibit 99.1, filed 2024. Table row: \"Massillon, Ohio 221 In progress Mid-to-late 2025\"",
+     "url": "https://www.sec.gov/Archives/edgar/data/1899123/000114036124032462/ef20032143_ex99-1.htm",
+     "accession": "0001140361-24-032462"
+    }
+   },
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s87eca601": {
+   "plannedBuild": {
+    "text": "\"The Gedu Datacenter is expected to commence operations in July 2023, upon which it is expected to contribute an additional 100MW to the Company’s aggregate electricity capacity, and is expected to support the operation of more than 30,000 mining machines that are expected to supply an additional 3.3 EH/s to the Company’s proprietary hash rate.\"",
+    "quote": "The Gedu Datacenter is expected to commence operations in July 2023, upon which it is expected to contribute an additional 100MW to the Company’s aggregate electricity capacity, and is expected to support the operation of more than 30,000 mining machines that are expected to supply an additional 3.3 EH/s to the Company’s proprietary hash rate.",
+    "cite": {
+     "label": "Bitdeer Technologies Group, Exhibit 99.1, filed July 2023",
+     "url": "https://www.sec.gov/Archives/edgar/data/1899123/000114036123033923/brhc20055667_ex99-1.htm",
+     "accession": "0001140361-23-033923"
+    }
+   },
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s68b7bb2d": {
+   "plannedBuild": {
+    "text": "\"Jigmeling, Bhutan 500 In progress Mid-Late 2025\"",
+    "quote": "Jigmeling, Bhutan 500 In progress Mid-Late 2025",
+    "cite": {
+     "label": "Bitdeer Technologies Group, Exhibit 99.1, filed 2024. Table row: \"Jigmeling, Bhutan 500 In progress Mid-Late 2025\"",
+     "url": "https://www.sec.gov/Archives/edgar/data/1899123/000114036124035749/ef20033612_ex99-1.htm",
+     "accession": "0001140361-24-035749"
+    }
+   },
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s201f1a36": {
+   "plannedBuild": {
+    "text": "\"Pipeline capacity - Oromia Region, Ethiopia 20 In progress Crypto Q1 2026\"",
+    "quote": "Pipeline capacity - Oromia Region, Ethiopia 20 In progress Crypto Q1 2026",
+    "cite": {
+     "label": "Bitdeer Technologies Group, Exhibit 99.1, filed Feb. 2026. Table row: \"Pipeline capacity - Oromia Region, Ethiopia 20 In progress Crypto Q1 2026\"",
+     "url": "https://www.sec.gov/Archives/edgar/data/1899123/000121390026015251/ea027678001ex99-1_bitdeer.htm",
+     "accession": "0001213900-26-015251"
+    }
+   },
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sdeec0fa9": {
+   "plannedBuild": {
+    "text": "\"9) Malaysia – A102 10 (Cyberjaya) 9.5 Q1’27 AI Cloud Construction in progress.\"",
+    "quote": "9) Malaysia – A102 10 (Cyberjaya) 9.5 Q1’27 AI Cloud Construction in progress.",
+    "cite": {
+     "label": "Bitdeer Technologies Group, Exhibit 99.1 (Q3 2026 results), filed Nov. 10, 2026. Table row label: \"9) Malaysia – A102 10 (Cyberjaya) 9.5 Q1’27\"",
+     "url": "https://www.sec.gov/Archives/edgar/data/1899123/000121390026117797/ea031140301ex99-1.htm",
+     "accession": "0001213900-26-117797"
+    }
+   },
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "se7aa19c9": {
+   "plannedBuild": {
+    "text": "\"Over 100 GB300 NVL72 racks were ordered ahead of energization, with full deployment and go-live targeted for Q2 2027.\"",
+    "quote": "Over 100 GB300 NVL72 racks were ordered ahead of energization, with full deployment and go-live targeted for Q2 2027.",
+    "cite": {
+     "label": "Bitdeer Technologies Group, Exhibit 99.1 (Q3 2026 results), filed Nov. 10, 2026. Table row label: \"8) Malaysia – A201 10 (Johor Bahru) 21.7 Q2’27\"",
+     "url": "https://www.sec.gov/Archives/edgar/data/1899123/000121390026117797/ea031140301ex99-1.htm",
+     "accession": "0001213900-26-117797"
+    }
+   },
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sa68e8738": {
+   "plannedBuild": {
+    "text": "\"Due to delivery delays for critical power and electrical equipment, energization is now targeted for Q4 2027.\"",
+    "quote": "Due to delivery delays for critical power and electrical equipment, energization is now targeted for Q4 2027.",
+    "cite": {
+     "label": "Bitdeer Technologies Group, Exhibit 99.1 (Q3 2026 results), filed Nov. 10, 2026. Table row label: \"8) Knoxville, TN 55 Q4’27\"",
+     "url": "https://www.sec.gov/Archives/edgar/data/1899123/000121390026117797/ea031140301ex99-1.htm",
+     "accession": "0001213900-26-117797"
+    }
+   },
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s6562abac": {
+   "plannedBuild": {
+    "text": "\"Energization is now targeted for H2 2028.\"",
+    "quote": "Energization is now targeted for H2 2028.",
+    "cite": {
+     "label": "Bitdeer Technologies Group, Exhibit 99.1 (Q3 2026 results), filed Nov. 10, 2026. Table row label: \"11) Wenatchee, WA 8.5 H2’28\"",
+     "url": "https://www.sec.gov/Archives/edgar/data/1899123/000121390026117797/ea031140301ex99-1.htm",
+     "accession": "0001213900-26-117797"
+    }
+   },
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s60eb5e5d": {
+   "plannedBuild": {
+    "text": "\"300 MW grid-interconnected development site, with target energization in Q4’28.\"",
+    "quote": "300 MW grid-interconnected development site, with target energization in Q4’28.",
+    "cite": {
+     "label": "Bitdeer Technologies Group, Exhibit 99.1 (Q3 2026 results), filed Nov. 10, 2026. Table row label: \"2) Weathersfield, OH (formerly referred to as “Niles”) 300 Q4’28\"",
+     "url": "https://www.sec.gov/Archives/edgar/data/1899123/000121390026117797/ea031140301ex99-1.htm",
+     "accession": "0001213900-26-117797"
+    }
+   },
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sc9899c10": {
+   "plannedBuild": {
+    "text": "\"In connection with change orders and the continued evolution of tenant requirements at Barber Lake, the lease amendment establishes a phased delivery schedule for the site, with individual data halls expected to be delivered from the fourth quarter of 2026 through the first quarter of 2027.\"",
+    "quote": "In connection with change orders and the continued evolution of tenant requirements at Barber Lake, the lease amendment establishes a phased delivery schedule for the site, with individual data halls expected to be delivered from the fourth quarter of 2026 through the first quarter of 2027.",
+    "cite": {
+     "label": "Cipher Digital Inc., Exhibit 99.1 (press release), filed Sep. 25, 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1819989/000181998926000043/barberlakeleaseamendmentpr.htm",
+     "accession": "0001819989-26-000043"
+    }
+   },
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s5660edba": {
+   "plannedBuild": {
+    "text": "\"Multiple data halls expected to achieve RFS through year -end at Black Pearl and Barber Lake\"",
+    "quote": "Multiple data halls expected to achieve RFS through year -end at Black Pearl and Barber Lake",
+    "cite": {
+     "label": "Cipher Digital Inc., business update presentation, Exhibit 99, filed 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1819989/000181998926000047/cipherdigital_businessup.htm",
+     "accession": "0001819989-26-000047"
+    }
+   },
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s77fd2294": {
+   "plannedBuild": {
+    "text": "\"The Company is also in the process of constructing two other sites for HPC tenants, with the 300 MW Barber Lake Facility for Fluidstack USA II Inc. (“Fluidstack”), expecting phased commencement in the fourth quarter of 2026 and the 100 MW Stingray data center (the “Stingray Facility”) expecting commencement in 2027.\"",
+    "quote": "The Company is also in the process of constructing two other sites for HPC tenants, with the 300 MW Barber Lake Facility for Fluidstack USA II Inc. (“Fluidstack”), expecting phased commencement in the fourth quarter of 2026 and the 100 MW Stingray data center (the “Stingray Facility”) expecting commencement in 2027.",
+    "cite": {
+     "label": "Cipher Digital Inc. Form 10-Q for the quarter ended Sep. 30, 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1819989/000181998926000050/cifr-20260930.htm",
+     "accession": "0001819989-26-000050"
+    }
+   },
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "se74d74e1": {
+   "plannedBuild": {
+    "text": "\"Completion of Initial Build Out at Odessa Data Center Expected by April 2023\"",
+    "quote": "Completion of Initial Build Out at Odessa Data Center Expected by April 2023",
+    "cite": {
+     "label": "Cipher Mining Inc. (now Cipher Digital), Exhibit 99.1, filed Mar. 14, 2023",
+     "url": "https://www.sec.gov/Archives/edgar/data/1819989/000095017023007705/cifr-ex99_1.htm",
+     "accession": "0000950170-23-007705"
+    }
+   },
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s2d8caa3a": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sdbb4bd74": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s9afbbe76": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sc8fd22ad": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s2c784a4a": {
+   "plannedBuild": {
+    "text": "\"CB-4: 168 MW phased Nov–Dec 2026\"",
+    "quote": "CB-4: 168 MW phased Nov–Dec 2026",
+    "cite": {
+     "label": "TeraWulf Inc., Exhibit 99.2 (Q3 2026 investor update), filed Nov. 6, 2026. Slide heading: \"336 MW PHASED DELIVERY AT LAKE MARINER\"",
+     "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026071306/terawulfq32026investorpr.htm",
+     "accession": "0001628280-26-071306"
+    }
+   },
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s77f61ea6": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sd5753fbf": {
+   "plannedBuild": {
+    "text": "\"Under the EPC milestone schedule, phased ready-for-service completions are expected to begin in late 2027 and continue through the second quarter of 2028.\"",
+    "quote": "Under the EPC milestone schedule, phased ready-for-service completions are expected to begin in late 2027 and continue through the second quarter of 2028.",
+    "cite": {
+     "label": "TeraWulf Inc., Exhibit 99.1 (press release), filed Nov. 4, 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026069810/wulfhawesvillecsaandepcmpr.htm",
+     "accession": "0001628280-26-069810"
+    }
+   },
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s2b11aa18": {
+   "plannedBuild": {
+    "text": "\"The initial 500 MW is expected to begin ramping in the fourth quarter of 2028, with the additional 500 MW targeted for delivery in 2029.\"",
+    "quote": "The initial 500 MW is expected to begin ramping in the fourth quarter of 2028, with the additional 500 MW targeted for delivery in 2029.",
+    "cite": {
+     "label": "TeraWulf Inc. Form 10-Q for the quarter ended Sep. 30, 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026071671/wulf-20260930.htm",
+     "accession": "0001628280-26-071671"
+    }
+   },
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sb48b90d7": {
+   "plannedBuild": {
+    "text": "\"Increased utility capacity under construction to 1,330 MW across the Company’s AI data center portfolio following the execution of the Beacon Point Phase 2 lease , with initial data hall delivery targeted for Q2 2027 at River Bend, Q3 2027 at Beacon Point Phase 1, and Q2 2028 at Beacon Point Phase 2.\"",
+    "quote": "Increased utility capacity under construction to 1,330 MW across the Company’s AI data center portfolio following the execution of the Beacon Point Phase 2 lease , with initial data hall delivery targeted for Q2 2027 at River Bend, Q3 2027 at Beacon Point Phase 1, and Q2 2028 at Beacon Point Phase 2.",
+    "cite": {
+     "label": "Hut 8 Corp., Exhibit 99.1 (Q3 2026 results), filed 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926122347/tm2628741d1_ex99-1.htm",
+     "accession": "0001104659-26-122347"
+    }
+   },
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s54212b6c": {
+   "plannedBuild": {
+    "text": "\"Increased utility capacity under construction to 1,330 MW across the Company’s AI data center portfolio following the execution of the Beacon Point Phase 2 lease , with initial data hall delivery targeted for Q2 2027 at River Bend, Q3 2027 at Beacon Point Phase 1, and Q2 2028 at Beacon Point Phase 2.\"",
+    "quote": "Increased utility capacity under construction to 1,330 MW across the Company’s AI data center portfolio following the execution of the Beacon Point Phase 2 lease , with initial data hall delivery targeted for Q2 2027 at River Bend, Q3 2027 at Beacon Point Phase 1, and Q2 2028 at Beacon Point Phase 2.",
+    "cite": {
+     "label": "Hut 8 Corp., Exhibit 99.1 (Q3 2026 results), filed 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926122347/tm2628741d1_ex99-1.htm",
+     "accession": "0001104659-26-122347"
+    }
+   },
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sf2f8c8e9": {
+   "plannedBuild": {
+    "text": "\"Helios I, Phase II is fully financed and under construction, with both buildings and the supporting substation progressing on schedule and within budget, and with construction activity expected to ramp significantly over the coming months, with data hall deliveries scheduled to begin in the second quarter of 2027.\"",
+    "quote": "Helios I, Phase II is fully financed and under construction, with both buildings and the supporting substation progressing on schedule and within budget, and with construction activity expected to ramp significantly over the coming months, with data hall deliveries scheduled to begin in the second quarter of 2027.",
+    "cite": {
+     "label": "Galaxy Digital Inc., Exhibit 99.1 (Q3 2026 press release), filed 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1859392/000185939226000108/glxy-20260930xpressrelease.htm",
+     "accession": "0001859392-26-000108"
+    }
+   },
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s9298495c": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "saa5ccc5d": {
+   "plannedBuild": {
+    "text": "\"Deployment will then begin at the Phase 3 Valenzuela site in September, the final stage of HIVE's fully funded path to 25 EH/s.\"",
+    "quote": "Deployment will then begin at the Phase 3 Valenzuela site in September, the final stage of HIVE's fully funded path to 25 EH/s.",
+    "cite": {
+     "label": "HIVE Digital Technologies Ltd., Exhibit 99.1, filed Aug. 25, 2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1720424/000106299325014939/exhibit99-1.htm",
+     "accession": "0001062993-25-014939"
+    }
+   },
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s04495d95": {
+   "plannedBuild": {
+    "text": "\"The Company currently operates approximately 440 MW of global power capacity and expects its energized footprint to reach approximately 540 MW following the planned energization of an additional 100 MW power purchase agreement at Yguazú in the fourth quarter of calendar 2026.\"",
+    "quote": "The Company currently operates approximately 440 MW of global power capacity and expects its energized footprint to reach approximately 540 MW following the planned energization of an additional 100 MW power purchase agreement at Yguazú in the fourth quarter of calendar 2026.",
+    "cite": {
+     "label": "HIVE Digital Technologies Ltd., Exhibit 99.1, filed 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1720424/000106299326005856/exhibit99-1.htm",
+     "accession": "0001062993-26-005856"
+    }
+   },
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s2cd62733": {
+   "plannedBuild": {
+    "text": "\"The new contracts underpin the initial phase of BUZZ's AI-optimized GPU deployment at its Canada West location in Manitoba, with compute capacity expected to come online during the quarter ending March 31, 2026.\"",
+    "quote": "The new contracts underpin the initial phase of BUZZ's AI-optimized GPU deployment at its Canada West location in Manitoba, with compute capacity expected to come online during the quarter ending March 31, 2026.",
+    "cite": {
+     "label": "HIVE Digital Technologies Ltd., Exhibit 99.1, filed 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1720424/000106299326000959/exhibit99-1.htm",
+     "accession": "0001062993-26-000959"
+    }
+   },
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sa32287a6": {
+   "plannedBuild": {
+    "text": "\"Targeting Q4 2025 delivery\"",
+    "quote": "Targeting Q4 2025 delivery",
+    "cite": {
+     "label": "IREN Ltd., Q3 FY25 results presentation, filed May 2025. Slide heading: \"Horizon 1 – 50MW Liquid-Cooled AI Data Center\"",
+     "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884825000043/q3fy25resultspressreleas.htm",
+     "accession": "0001878848-25-000043"
+    }
+   },
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sd561ac8e": {
+   "plannedBuild": {
+    "text": "\"Sweetwater 1 (1,400MW) – April 2026 energization\"",
+    "quote": "Sweetwater 1 (1,400MW) – April 2026 energization",
+    "cite": {
+     "label": "IREN Ltd., Q3 FY25 results presentation, filed May 2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884825000043/q3fy25resultspressreleas.htm",
+     "accession": "0001878848-25-000043"
+    }
+   },
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s048da870": {
+   "plannedBuild": {
+    "text": "\"The first 1.4 EH/s (50MW) remains on track to be energized by the end of Q3 2022 with the additional 1.0 EH/s (35MW) anticipated to come online in 2023.\"",
+    "quote": "The first 1.4 EH/s (50MW) remains on track to be energized by the end of Q3 2022 with the additional 1.0 EH/s (35MW) anticipated to come online in 2023.",
+    "cite": {
+     "label": "Iris Energy Ltd. (now IREN), Form 6-K, Exhibit 99.1, filed 2022. Section heading: \"Prince George update (2.4 EH/s, 85MW) – BC, Canada\"",
+     "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036122003997/brhc10033560_ex99-1.htm",
+     "accession": "0001140361-22-003997"
+    }
+   },
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s8bcde130": {
+   "plannedBuild": {
+    "text": "\"Upon the anticipated completion and energization of our Mackenzie and Prince George sites, we expect our three sites in BC to support approximately 160MW of aggregate power capacity and operating capacity of approximately 4.7 EH/s by the end of 2022.\"",
+    "quote": "Upon the anticipated completion and energization of our Mackenzie and Prince George sites, we expect our three sites in BC to support approximately 160MW of aggregate power capacity and operating capacity of approximately 4.7 EH/s by the end of 2022.",
+    "cite": {
+     "label": "Iris Energy Ltd. (now IREN) Form 20-F, filed 2022",
+     "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036122033208/brhc10041484_20f.htm",
+     "accession": "0001140361-22-033208"
+    }
+   },
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s83c0a914": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s5eab9915": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s92f03ff4": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s4e9cfd1b": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sa2ef7e40": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s57d8c66b": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sa0025251": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s2d260a3e": {
+   "plannedBuild": {
+    "text": "\"Riot Corsicana expects to construct and deliver this capacity in three phases comprising a total of 40 blocks, with each phase delivered on a block-by-block basis, as follows: ● Phase 1, consisting of Blocks 1 through 16 and a total of 400 MW of critical IT load capacity, with the first block targeted to commence on June 28, 2027 and the full phase targeted to commence on September 11, 2027; ● Phase 2, consisting of Blocks 17 through 24 and a total of 200 MW of critical IT load capacity, with the first block targeted to commence on December 24, 2027 and the full phase targeted to commence on January 28, 2028; and ● Phase 3, consisting of Blocks 25 through 40 and a total of 310 MW of critical IT load capacity, with the first block and the full phase each targeted to commence on July 30, 2028.\"",
+    "quote": "Riot Corsicana expects to construct and deliver this capacity in three phases comprising a total of 40 blocks, with each phase delivered on a block-by-block basis, as follows: ● Phase 1, consisting of Blocks 1 through 16 and a total of 400 MW of critical IT load capacity, with the first block targeted to commence on June 28, 2027 and the full phase targeted to commence on September 11, 2027; ● Phase 2, consisting of Blocks 17 through 24 and a total of 200 MW of critical IT load capacity, with the first block targeted to commence on December 24, 2027 and the full phase targeted to commence on January 28, 2028; and ● Phase 3, consisting of Blocks 25 through 40 and a total of 310 MW of critical IT load capacity, with the first block and the full phase each targeted to commence on July 30, 2028.",
+    "cite": {
+     "label": "Riot Platforms Inc. Form 10-Q for the quarter ended Sep. 30, 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1167419/000110465926122417/riot-20260930x10q.htm",
+     "accession": "0001104659-26-122417"
+    }
+   },
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s22fdec13": {
+   "plannedBuild": {
+    "text": "\"Full 50 MW remains on track for May 2027 ready-for-service\"",
+    "quote": "Full 50 MW remains on track for May 2027 ready-for-service",
+    "cite": {
+     "label": "Riot Platforms Inc., Exhibit 99.2 (presentation), filed 2026. Slide heading: \"ROCKDALE SITE - PROGRESS UPDATE\"",
+     "url": "https://www.sec.gov/Archives/edgar/data/1167419/000110465926122368/riot-ex99d2.htm",
+     "accession": "0001104659-26-122368"
+    }
+   },
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sa0829f98": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s9abf64c0": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s0b0f0f68": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s4a4775a0": {
+   "plannedBuild": {
+    "text": "\"The Sandersville Lease provides an initial term of 20 years, with lease commencement expected in November 2027 and expiration of the initial term expected in November 2047, subject to the agreement’s commencement provisions.\"",
+    "quote": "The Sandersville Lease provides an initial term of 20 years, with lease commencement expected in November 2027 and expiration of the initial term expected in November 2047, subject to the agreement’s commencement provisions.",
+    "cite": {
+     "label": "CleanSpark, Inc. Form 10-K for the fiscal year ended Sep. 30, 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/827876/000119312526476040/clsk-20260930.htm",
+     "accession": "0001193125-26-476040"
+    }
+   },
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s3a6b0b7c": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sab3644de": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s41362d33": {
+   "plannedBuild": {
+    "text": "\"We also own a 34-acre greenfield site in Columbus, Mississippi, which we expect will provide access to 40 MW of datacenter capacity by the third quarter of 2027.\"",
+    "quote": "We also own a 34-acre greenfield site in Columbus, Mississippi, which we expect will provide access to 40 MW of datacenter capacity by the third quarter of 2027.",
+    "cite": {
+     "label": "Greenidge Generation Holdings Inc. (Vulcan Infrastructure & Power) Form 10-Q for the quarter ended Sep. 30, 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1844971/000162828026074207/gree-20260930.htm",
+     "accession": "0001628280-26-074207"
+    }
+   },
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sb610381b": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s0b3d63ca": {
+   "plannedBuild": {
+    "text": "\"Columbiana Phase 1 tenant access and commissioning expected on December 15, 2026, with billing expected to begin in January 2027.\"",
+    "quote": "Columbiana Phase 1 tenant access and commissioning expected on December 15, 2026, with billing expected to begin in January 2027.",
+    "cite": {
+     "label": "Digi Power X Inc., Exhibit 99.1 (Q3 2026 results), filed Nov. 13, 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1854368/000121390026119211/ea031212101ex99-1.htm",
+     "accession": "0001213900-26-119211"
+    }
+   },
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sa6f2b5ce": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s528845b8": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sa8de10ba": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s0e066a5b": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s5456c282": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "scfbbb746": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sde84a4f5": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s58530d9f": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sf98f42c5": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s3921cb12": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sdc6c506b": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "seb2447dd": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "saba5dfde": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sef141bf4": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sd2d3f894": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sd75bddd7": {
+   "plannedBuild": {
+    "text": "\"In New Jersey, we now expect to have delivered more than half of the capacity contracted with Microsoft by the end of the year, with the remaining tranches now scheduled for 2Q27. In late Q3, DataOne started to retire some of the site’s temporary generation ahead of the move to permanent power.\"",
+    "quote": "In New Jersey, we now expect to have delivered more than half of the capacity contracted with Microsoft by the end of the year, with the remaining tranches now scheduled for 2Q27. In late Q3, DataOne started to retire some of the site’s temporary generation ahead of the move to permanent power.",
+    "cite": {
+     "label": "Nebius Group N.V., Exhibit 99.2 (Q3 2026 letter to shareholders), filed Nov. 12, 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-2.htm",
+     "accession": "0001104659-26-126008"
+    }
+   },
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s3b5c52ac": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "se04ca19d": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sf6d059aa": {
+   "plannedBuild": {
+    "text": "\"We expect to develop up to 2 GW of gross power generation capacity by the first half of 2028, with the potential for multi-gigawatt expansion scalable to over 6.5 GW of IT load power and over 8 GW of gross power.\"",
+    "quote": "We expect to develop up to 2 GW of gross power generation capacity by the first half of 2028, with the potential for multi-gigawatt expansion scalable to over 6.5 GW of IT load power and over 8 GW of gross power.",
+    "cite": {
+     "label": "Nscale, SEC filing filed Nov. 12, 2026. Paragraph opening sentence: \"The Monarch Compute Campus expands our U.S. footprint\"",
+     "url": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm",
+     "accession": "0001193125-26-458722"
+    }
+   },
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "se79ef487": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s70b0d790": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s9c097fb6": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sd3afe4f4": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s14305bcc": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s0536e957": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sd388a4ac": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s6e4492fd": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "scac26207": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s6a36e77d": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s520e8680": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s88f247cd": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s3f8cf282": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sbbe497d2": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s8dd3df18": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s5962cd26": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sc24f6d7d": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s9bcd07f3": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s3186ccb4": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s53591f0a": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s5b3ae21e": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sdf0562c9": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s8d4bfcba": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s1a702b7b": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sc13e1840": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s5078d6cc": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sf9c25dfb": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s0bae4a67": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sf6d1e53e": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sb56e23d7": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s5d8a4284": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s8a7c986c": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s0c11e2a6": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sbe894a50": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s62ff2a79": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s7b809655": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s5794f86f": {
+   "plannedBuild": {
+    "text": "\"Power delivery expected by the end of 2027\"",
+    "quote": "Power delivery expected by the end of 2027",
+    "cite": {
+     "label": "New Era Energy & Digital, Inc., Exhibit 99.2 (presentation), filed 2026. Slide heading: \"Advancing TCDC Toward Commercial Delivery\"",
+     "url": "https://www.sec.gov/Archives/edgar/data/2028336/000121390026118324/ea031194701ex99-2.htm",
+     "accession": "0001213900-26-118324"
+    }
+   },
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sb46c4c4c": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "scd88e0b5": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sc993ca55": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s1dd5b487": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sdeb4c045": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s1f35e3b7": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sedd93122": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sb8eced25": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s980f6f40": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s49a8f836": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s7ae3e414": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sf384d710": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s73f57e90": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s701b7889": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "scda5c16e": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sab46984d": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s2ebfba19": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sef2b7a35": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s2dfaae8c": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sf3ebfa38": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s155b4fe4": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s4ab38bd8": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s39ca41bf": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sed5d0cdf": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s2faf0da9": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sabbbf3de": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sd3aec88a": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s1147f568": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s998e4bad": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s87eb195b": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sea79a27e": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sec3d1b50": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s8799c4b9": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "scc037efa": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sba7718db": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s1337af5b": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s8df0bf3e": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sd94f8235": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s8c718402": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s7f79457f": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sa4c3c888": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sa070c200": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s4bc399ac": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s3dc5eb08": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s9b42de30": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sa0b07f16": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s0cc5ca6f": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s758c8eab": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s260bc666": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s7b2a5ae0": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s8143e548": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s4dd0c876": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sf24d4a09": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sef31393c": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s7f24805a": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sa285b3a3": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sbfdf1ca2": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "se15881d0": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s0e2f54f8": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sec1964a3": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s71128804": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s5867ca7c": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s96021893": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s73b4cd7f": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s07d3c736": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s538f05fe": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s810bf549": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "saa8f2784": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s415bc5e8": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s75ed728f": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s1389eb60": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sf9a41a8c": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s0d5cafff": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s8d906de3": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s8fd83794": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s3b30924c": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sc8636d61": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s5f03d603": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s4001517a": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sb18afd75": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sf824b20e": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s8c5d1920": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s23780b58": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s2e1bca58": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s12ac3fa2": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sb7b52dea": {
+   "plannedBuild": {
+    "text": "\"Construction at the Snyder site commenced in July 2026. The initial phase is designed to deliver 8 MW of powered shell capacity, with potential expansion to 25 MW in a second phase, and the Company is targeting commercial operation of the initial phase in the first half of 2027.\"",
+    "quote": "Construction at the Snyder site commenced in July 2026. The initial phase is designed to deliver 8 MW of powered shell capacity, with potential expansion to 25 MW in a second phase, and the Company is targeting commercial operation of the initial phase in the first half of 2027.",
+    "cite": {
+     "label": "Energy Vault Holdings, Inc. Form 10-Q for the quarter ended Sep. 30, 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1828536/000182853626000119/nrgv-20260930.htm",
+     "accession": "0001828536-26-000119"
+    }
+   },
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s6ef9539d": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s08ae8bbc": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sd941dc0c": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sb5c91773": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sf42d2ed4": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s0fc95203": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s9cd632dc": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s05820ce3": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s1bebd185": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s7e09ec44": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s7f5e6b10": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sda73efe7": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s8052919f": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s56357184": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s7d9ff62b": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "scfeaf445": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s3aab8644": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s322f7046": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s0b8c8f1a": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s49bd9617": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s6270bcbf": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s9c1e69f6": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s9350c5f9": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s5905b9cc": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sdb34eb40": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s7f2cd56b": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s689124ad": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "se7e4a669": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s538f8eb1": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sae1cfbbe": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s96a80e03": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s303cdf35": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s326f419c": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s41676304": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "se92182d7": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s2ebcc73e": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s8d6836ef": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s6dd4c01b": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s16ceab56": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "se31d89b4": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "scdf3b905": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s88bf9bcc": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s049328f6": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sd9ab8f60": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s130defde": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s50cfab0d": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s2d9dcc58": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s77ba38a7": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s966aaa84": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s8cb9c9e7": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s8d282ea3": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s75694998": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sa5e10818": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s7e2f0212": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s3a74c46a": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s348b296d": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sb2ea82f2": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sb912bd6a": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sef305762": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s40395909": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s05ba3765": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s10dcdb20": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "seceb6ace": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s343e9772": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s7c954d0c": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sc00b3ac7": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sdfd64f6a": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s475f537d": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s40970239": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "se84ee026": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sc2728648": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s46860fb0": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s5f20c6d2": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sb2c281bd": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sb11d7dd6": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sb31689be": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sf3876214": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s7f879d25": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sd8a5a195": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s0e2630b4": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sa659ade0": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s547974e2": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s8ad658f0": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sbc54ce26": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s5edac16a": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sb26cf90a": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s84e6251d": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s74fd7684": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sb136b1df": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sdc17b39a": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s9d92d204": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s2cabb023": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s42b63e7e": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s262e1209": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s7cb48c75": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s6cf0c56c": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sbfa81268": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s305fb562": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sdf8d661c": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s901f6395": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s8d254cbc": {
+   "plannedBuild": {
+    "text": "\"New 1.6GW data center campus in Oklahoma o Increases secured grid-connected power to >4.5GW o Grid-studies complete, with power scheduled to ramp from 2028\"",
+    "quote": "New 1.6GW data center campus in Oklahoma o Increases secured grid-connected power to >4.5GW o Grid-studies complete, with power scheduled to ramp from 2028",
+    "cite": {
+     "label": "IREN Ltd., Exhibit 99.1 (Q2 FY26 results), filed 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000014/a991irenreportsq2fy26res.htm",
+     "accession": "0001878848-26-000014"
+    }
+   },
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "s9bdca4f3": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  },
+  "sfb9ab2a7": {
+   "plannedBuild": null,
+   "futureBuild": null,
+   "currentTenants": null,
+   "potentialTenants": null
+  }
+ }
+}
