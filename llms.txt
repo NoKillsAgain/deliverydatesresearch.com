@@ -1,0 +1,34 @@
+# Delivery Dates Research
+
+> Delivery Dates Research compares the delivery dates companies promise for data centers with what their SEC filings later report.
+
+The homepage is a map of data centers around the world. Click a gold dot to see what the company's filing promised and where the site stands, with the source. The live tour pilot is Applied Digital, Ellendale, North Dakota.
+
+Delivery Dates Research tracks 79 past-due delivery promises from 8 companies: Applied Digital (APLD), Bitdeer Technologies Group (BTDR), Cipher Digital (CIFR), HIVE Digital Technologies (HIVE), IREN, Keel Infrastructure (KEEL), Soluna Holdings (SLNH) and TeraWulf (WULF). Each promise has its own page under /promise/.
+
+## Figures
+
+- 31 of 79 promises slipped (22 late + 9 moved), 39.2%, median 62 days, range 1–366, as of Oct. 7, 2026.
+- On time: 40 of 79 (50.6%), as of Oct. 7, 2026.
+
+## Pages
+
+- [Home](https://deliverydatesresearch.com/): the data-center map, the live tour and the delivery-date record.
+- [Explore](https://deliverydatesresearch.com/explore.html): all 79 promises, one dot each.
+- [Coverage](https://deliverydatesresearch.com/coverage.html): the 79 promises listed by ticker, each linking to its promise page.
+- [Methodology](https://deliverydatesresearch.com/methodology.html): how promised delivery dates are scored against SEC filings.
+- [Corrections](https://deliverydatesresearch.com/corrections.html): how corrections are logged and dated.
+- [About](https://deliverydatesresearch.com/about.html): who runs Delivery Dates Research.
+- [Press](https://deliverydatesresearch.com/press.html): boilerplate and contact.
+- [Find us](https://deliverydatesresearch.com/find-us.html): where to follow Delivery Dates Research.
+- [Request a ticker](https://deliverydatesresearch.com/request.html): ask for a company to be added.
+- [Advertise](https://deliverydatesresearch.com/advertise.html): sponsor or advertise.
+- [Dataset license](https://deliverydatesresearch.com/license.html): license terms for the dataset.
+- [Terms](https://deliverydatesresearch.com/terms.html), [Privacy](https://deliverydatesresearch.com/privacy.html).
+
+## Elsewhere
+
+- [Newsletter on Substack](https://deliverydates.substack.com/)
+- [Sitemap](https://deliverydatesresearch.com/sitemap.xml)
+
+Informational research only. Not investment advice.
